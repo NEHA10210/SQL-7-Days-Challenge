@@ -68,6 +68,7 @@ This portfolio demonstrates SQL skills progression from basic to production-grad
 ---
 
 ## 📁 Project Structure
+
 SQL-7-Days-Challenge/
 ├── Day 1 - E-Commerce Sales Summary/
 │   ├── README.md
